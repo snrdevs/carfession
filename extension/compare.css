@@ -1,0 +1,13 @@
+/* Bootstrap'in karşılamadığı kısım: sabit başlık satırı ve sabit ilk sütun. */
+.compare-wrap{max-height:calc(100vh - 150px);overflow:auto;width:fit-content;max-width:100%}
+.compare{width:auto;border-collapse:separate;border-spacing:0}
+.compare th[scope=row],.compare .corner{position:sticky;left:0;z-index:1;width:150px;min-width:150px;background:#fff;font-weight:500}
+.compare td,.compare th[scope=col]{width:300px;min-width:300px;max-width:300px;overflow-wrap:anywhere;border-left:1px solid var(--bs-border-color-translucent)}
+.compare thead th{position:sticky;top:0;z-index:2;background:#fff;border-bottom:2px solid var(--bs-border-color)}
+.compare thead .corner{top:0;z-index:3;border-bottom:2px solid var(--bs-border-color)}
+.compare .group th{position:static;background:var(--bs-tertiary-bg);font-weight:600;border-left:0}
+.compare .group span{position:sticky;left:.75rem}
+@media (max-width:600px){
+  .compare th[scope=row],.compare .corner{width:104px;min-width:104px;font-size:.85rem}
+  .compare td,.compare th[scope=col]{width:230px;min-width:230px;max-width:230px}
+}

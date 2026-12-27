@@ -1,0 +1,6 @@
+node_modules/
+dist/
+test/.h*.mjs
+.edit.cjs
+.claude/
+.env*

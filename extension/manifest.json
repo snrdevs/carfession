@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Carfession",
+  "version": "0.12.1",
+  "description": "Arabanın itirafı: açtığınız otomobil ilanında risk işaretlerini, fiyat karşılaştırmasını ve Gemini yorumunu gösterir.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*", "https://*.shbdn.com/*", "https://*.sahibinden.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://www.sahibinden.com/*"], "js": ["guard.js"], "run_at": "document_start" },
+    { "matches": ["https://www.sahibinden.com/*", "https://banaozel.sahibinden.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "action": { "default_title": "Karşılaştırma listesini aç" },
+  "options_page": "options.html"
+}

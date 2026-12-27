@@ -1,0 +1,18 @@
+:host{all:initial;position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;overflow:hidden!important;pointer-events:none;z-index:2147483647}
+:host([hidden]){display:none!important}
+*{box-sizing:border-box;font-family:system-ui,"Segoe UI",sans-serif}
+button{font-size:13.5px;padding:7px 12px;border:1px solid #b9c5d1;border-radius:6px;background:#fff;color:#203a52;cursor:pointer}button:hover{background:#eef3f8}button:disabled{opacity:.55;cursor:default}
+button:focus-visible,textarea:focus-visible{outline:3px solid #ffb020;outline-offset:1px}
+.primary{background:#1f5f92;border-color:#1f5f92;color:#fff;font-weight:600}.primary:hover{background:#174b75}
+.start{position:absolute;pointer-events:auto;box-shadow:0 2px 10px #0007}
+.stage{position:absolute;inset:0;pointer-events:auto;cursor:crosshair;touch-action:none;overflow:hidden}
+.hint{position:absolute;left:50%;top:14px;transform:translateX(-50%);padding:8px 14px;border-radius:6px;background:#10202ff0;color:#fff;font-size:14px;pointer-events:none}
+.sel{position:absolute;border:2px solid #ffb020;box-shadow:0 0 0 9999px #0009;pointer-events:none}
+.frame{position:absolute;outline:1px dashed #ffffffa0;pointer-events:none}
+.pop{position:absolute;width:360px;max-width:calc(100vw - 16px);max-height:min(560px,calc(100vh - 16px));display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:10px;background:#fff;color:#1d2b38;font-size:14px;line-height:1.45;box-shadow:0 8px 30px #000a;cursor:auto;touch-action:auto}
+.pop header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.log{overflow-y:auto;display:flex;flex-direction:column;gap:8px;min-height:0}
+.msg{max-width:92%;padding:8px 11px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.user{align-self:flex-end;background:#1f5f92;color:#fff}.model{align-self:flex-start;background:#eef2f6}
+textarea{width:100%;min-height:62px;padding:8px;border:1px solid #b9c5d1;border-radius:6px;font-size:14px;color:#1d2b38;background:#fff;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px}.err{margin:0;color:#a3221b}.err:empty{display:none}

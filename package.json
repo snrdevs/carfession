@@ -1,0 +1,15 @@
+{
+  "name": "carfession",
+  "version": "0.12.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.9",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0"
+  }
+}
