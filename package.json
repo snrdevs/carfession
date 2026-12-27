@@ -1,13 +1,15 @@
 {
   "name": "carfession",
-  "version": "0.12.1",
+  "version": "0.12.2",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "icons": "node icons/render.mjs",
     "test": "node --test test/*.test.js"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "bootstrap": "^5.3.9",
     "esbuild": "^0.28.2",
     "jsdom": "^31.3.0"

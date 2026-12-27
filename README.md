@@ -1,3 +1,5 @@
+<img src="extension/icons/128.png" width="96" alt="Carfession ikonu">
+
 # Carfession
 
 *Car + confession: arabanın itirafı.*
@@ -34,4 +36,4 @@ Tramer tutarı, fiyat geçmişi ve arama sayfası etiketleri fikri zeitgeist352/
 Sahibinden.com ya da Google ile bağlantılı değildir.
 
 ## Geliştirme
-`npm install`, `npm run build`, `npm test`. Örnek sayfalarla denemek için: `node test/harness.mjs`.
+`npm install`, `npm run build`, `npm test`. İkonlar `icons/` içindeki SVG'lerden `npm run icons` ile üretilir. Örnek sayfalarla denemek için: `node test/harness.mjs`.
